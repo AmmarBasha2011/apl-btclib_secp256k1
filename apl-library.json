@@ -1,0 +1,20 @@
+{
+  "name": "btclib_secp256k1",
+  "package": "btclib-secp256k1",
+  "version": "1.0.0",
+  "title": "مكتبة btclib_secp256k1 — مكتبة btclib_secp256k1 للغة APL للغة APL",
+  "description": "مكتبة btclib_secp256k1 للغة APL. كلمات عربية للغة APL تلف حزمة btclib_secp256k1.",
+  "entry": "btclib_secp256k1_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "btclib-secp256k1"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "btclib_secp256k1"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-btclib_secp256k1"
+}
